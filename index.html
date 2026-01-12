@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Happy Nest | Greenvale Pet Care</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+        .pink-gradient { background: linear-gradient(135deg, #fff5f8 0%, #ffffff 100%); }
+        .glass-card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.3); }
+        .custom-shadow { box-shadow: 0 20px 50px rgba(255, 105, 180, 0.15); }
+    </style>
+</head>
+<body class="pink-gradient text-gray-900">
+
+    <nav class="sticky top-0 z-50 glass-card px-6 py-4 flex items-center justify-between max-w-7xl mx-auto mt-4 rounded-full">
+        <div class="flex items-center space-x-2">
+            <span class="text-2xl">🐾</span>
+            <span class="font-extrabold text-xl tracking-tight">The Happy Nest</span>
+        </div>
+        <div class="hidden md:flex space-x-8 font-semibold text-gray-400">
+            <a href="#services" class="hover:text-pink-500 transition">Services</a>
+            <a href="#about" class="hover:text-pink-500 transition">About Sharni</a>
+            <a href="#reviews" class="hover:text-pink-500 transition">Reviews</a>
+            <a href="#faq" class="hover:text-pink-500 transition">FAQ</a>
+        </div>
+        <button class="bg-pink-500 text-white px-6 py-2 rounded-full font-bold shadow-lg shadow-pink-200">Book Stay</button>
+    </nav>
+
+    <section class="max-w-7xl mx-auto px-10 py-20 flex flex-col lg:row items-center gap-12">
+        <div class="lg:w-1/2 space-y-6">
+            <span class="bg-pink-100 text-pink-500 px-4 py-2 rounded-full font-bold text-sm uppercase tracking-widest">Greenvale's #1 Pet Hotel</span>
+            <h1 class="text-6xl font-extrabold leading-tight">Your pet's <span class="text-pink-500 underline decoration-pink-200">home away</span> from home.</h1>
+            <p class="text-gray-500 text-lg">Personalized, family-style care where pets are never left unattended.</p>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-10 py-16 grid md:grid-cols-3 gap-8 text-center">
+        <div class="p-10 rounded-[40px] bg-white custom-shadow">
+            <div class="text-5xl mb-4">🏠</div>
+            <h3 class="font-bold text-xl mb-2">No Kennels</h3>
+            <p class="text-gray-400">Pets roam freely in a safe, loving family environment.</p>
+        </div>
+        <div class="p-10 rounded-[40px] bg-pink-500 text-white shadow-2xl">
+            <div class="text-5xl mb-4">📸</div>
+            <h3 class="font-bold text-xl mb-2">Daily Updates</h3>
+            <p class="opacity-90">Receive daily photos and videos of your happy pet.</p>
+        </div>
+        <div class="p-10 rounded-[40px] bg-white custom-shadow">
+            <div class="text-5xl mb-4">🛡️</div>
+            <h3 class="font-bold text-xl mb-2">24/7 Care</h3>
+            <p class="text-gray-400">Constant adult supervision—they are never left alone.</p>
+        </div>
+    </section>
+
+    <section id="services" class="max-w-7xl mx-auto px-10 py-20">
+        <h2 class="text-4xl font-extrabold mb-12">Care Packages</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="group bg-white p-8 rounded-[40px] border-2 border-transparent hover:border-pink-500 transition-all">
+                <p class="text-pink-500 font-bold mb-4">From $50/day</p>
+                <h4 class="text-2xl font-bold mb-4">Pet Boarding</h4>
+                <ul class="text-gray-400 space-y-2 text-sm">
+                    <li>• Overnight stays</li>
+                    <li>• Constant supervision</li>
+                    <li>• Medication admin</li>
+                </ul>
+            </div>
+            <div class="group bg-white p-8 rounded-[40px] border-2 border-transparent hover:border-pink-500 transition-all">
+                <p class="text-pink-500 font-bold mb-4">Day Care</p>
+                <h4 class="text-2xl font-bold mb-4">Pet Minding</h4>
+                <p class="text-sm text-gray-400">Ideal for workdays or events.</p>
+            </div>
+            <div class="group bg-white p-8 rounded-[40px] border-2 border-transparent hover:border-pink-500 transition-all">
+                <p class="text-pink-500 font-bold mb-4">Exercise</p>
+                <h4 class="text-2xl font-bold mb-4">Dog Walking</h4>
+                <p class="text-sm text-gray-400">Daily walks for all dog sizes.</p>
+            </div>
+            <div class="group bg-white p-8 rounded-[40px] border-2 border-transparent hover:border-pink-500 transition-all">
+                <p class="text-pink-500 font-bold mb-4">Bonus</p>
+                <h4 class="text-2xl font-bold mb-4">Basic Training</h4>
+                <p class="text-sm text-gray-400">Support for shy or playful pets.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="max-w-7xl mx-auto px-10 py-20 bg-gray-900 rounded-[60px] text-white flex flex-col md:row items-center gap-12">
+        <div class="w-full md:w-1/3 aspect-square bg-pink-500 rounded-[40px] flex items-center justify-center text-8xl">👩‍🌾</div>
+        <div class="w-full md:w-2/3 space-y-6">
+            <h2 class="text-4xl font-extrabold">Meet Sharni</h2>
+            <p class="text-gray-400 text-lg leading-relaxed">
+                With a passion for animal welfare, Sharni provides a responsible and personal touch. Known as a "pet whisperer," she ensures every guest—from shy cats to large Labradors—feels safe and loved.
+            </p>
+            <div class="flex gap-4">
+                <span class="px-4 py-2 bg-gray-800 rounded-full text-xs font-bold uppercase">Passionate</span>
+                <span class="px-4 py-2 bg-gray-800 rounded-full text-xs font-bold uppercase">Responsible</span>
+                <span class="px-4 py-2 bg-gray-800 rounded-full text-xs font-bold uppercase">Greenvale Local</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-5xl mx-auto px-10 py-24 text-center">
+        <h3 class="text-3xl font-bold mb-6">Small Groups, Big Attention</h3>
+        <p class="text-gray-500 mb-10 text-lg">We only host up to 3 pets at a time to ensure 1:1 care.</p>
+        <div class="flex justify-center space-x-4">
+            <div class="w-16 h-16 bg-pink-500 rounded-2xl flex items-center justify-center text-2xl">🐕</div>
+            <div class="w-16 h-16 bg-pink-500 rounded-2xl flex items-center justify-center text-2xl">🐕</div>
+            <div class="w-16 h-16 bg-pink-100 rounded-2xl flex items-center justify-center text-2xl text-pink-300">🐾</div>
+        </div>
+        <p class="mt-4 text-sm font-bold text-pink-500 italic">One spot left for this weekend!</p>
+    </section>
+
+    <section id="reviews" class="py-20 bg-pink-50 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-10 mb-12 flex justify-between items-end">
+            <div>
+                <h2 class="text-4xl font-extrabold">Happy Tails</h2>
+                <p class="text-gray-500">What our pet parents say</p>
+            </div>
+        </div>
+        <div class="flex space-x-6 px-10 animate-pulse hover:pause">
+            <div class="min-w-[350px] bg-white p-8 rounded-[40px] shadow-sm">
+                <div class="flex text-yellow-400 mb-4">★★★★★</div>
+                <p class="text-gray-600 italic">"Sharni is truly a pet whisperer! My anxious dog came home happy and calm."</p>
+                <p class="mt-6 font-bold">— Happy Customer</p>
+            </div>
+            <div class="min-w-[350px] bg-white p-8 rounded-[40px] shadow-sm">
+                <div class="flex text-yellow-400 mb-4">★★★★★</div>
+                <p class="text-gray-600 italic">"The daily photo updates made my vacation so much more relaxing."</p>
+                <p class="mt-6 font-bold">— Pet Owner</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-10 py-24 grid md:grid-cols-2 gap-16 items-center">
+        <div>
+            <h2 class="text-4xl font-extrabold mb-6">Is my pet a good fit?</h2>
+            <p class="text-gray-500 mb-8">We welcome pets of all shapes and sizes, from tiny (1kg) to very large (40kg+).</p>
+            <div class="space-y-4">
+                <div class="flex items-center space-x-4 p-4 bg-white rounded-2xl">
+                    <span class="text-green-500 font-bold">✓</span>
+                    <span class="font-semibold">Dogs & Cats welcome</span>
+                </div>
+                <div class="flex items-center space-x-4 p-4 bg-white rounded-2xl">
+                    <span class="text-green-500 font-bold">✓</span>
+                    <span class="font-semibold">Child-friendly environment</span>
+                </div>
+                <div class="flex items-center space-x-4 p-4 bg-white rounded-2xl">
+                    <span class="text-green-500 font-bold">✓</span>
+                    <span class="font-semibold">Shy & Anxious pet specialist</span>
+                </div>
+            </div>
+        </div>
+        <div class="bg-pink-200 aspect-video rounded-[50px] flex items-center justify-center text-6xl shadow-inner">📸</div>
+    </section>
+
+    <section id="faq" class="max-w-3xl mx-auto px-10 py-20" x-data="{ selected: null }">
+        <h2 class="text-4xl font-extrabold mb-10 text-center">Frequently Asked</h2>
+        <div class="space-y-4">
+            <div class="bg-white rounded-3xl overflow-hidden border border-gray-100">
+                <button @click="selected !== 1 ? selected = 1 : selected = null" class="w-full p-6 text-left font-bold flex justify-between">
+                    Where are you located? <span>+</span>
+                </button>
+                <div x-show="selected === 1" class="p-6 pt-0 text-gray-500">
+                    We are located at 36 Helenic Dr, Greenvale VIC 3059.
+                </div>
+            </div>
+            <div class="bg-white rounded-3xl overflow-hidden border border-gray-100">
+                <button @click="selected !== 2 ? selected = 2 : selected = null" class="w-full p-6 text-left font-bold flex justify-between">
+                    What are your hours? <span>+</span>
+                </button>
+                <div x-show="selected === 2" class="p-6 pt-0 text-gray-500">
+                    We are open 24 hours a day, 7 days a week!
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-6 mb-20">
+        <div class="bg-pink-500 rounded-[60px] p-20 text-center text-white space-y-8">
+            <h2 class="text-5xl font-extrabold italic">Ready to join the family?</h2>
+            <p class="text-xl opacity-90">Spots fill up fast. Contact Sharni to book your pet's stay.</p>
+            <div class="flex flex-col md:row justify-center items-center gap-4">
+                <a href="tel:+61432039326" class="bg-white text-pink-500 px-10 py-4 rounded-full font-bold text-xl hover:scale-105 transition-transform">Call +61 432 039 326</a>
+                <a href="https://facebook.com" class="bg-blue-600 text-white px-10 py-4 rounded-full font-bold text-xl flex items-center">
+                    Facebook Page
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="max-w-7xl mx-auto px-10 py-10 border-t flex flex-col md:row justify-between text-gray-400 text-sm">
+        <p>© 2026 The Happy Nest Melbourne. All rights reserved.</p>
+        <div class="flex space-x-6 mt-4 md:mt-0">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+        </div>
+    </footer>
+
+</body>
+</html>
